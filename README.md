@@ -16,32 +16,30 @@
 
 # 💻 Tech Stack:
 
-<p align="center">
-  <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,js&perline=10" alt="Languages"/><br/>
-
-  <!-- Frontend & Backend -->
-  <img src="https://skillicons.dev/icons?i=react,redux,reactrouter,nodejs,express,flask,ejs&perline=10" alt="Frontend and Backend"/><br/>
-
-  <!-- Databases & Authentication -->
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&perline=10" alt="Databases"/><br/>
-
-  <!-- AI / ML -->
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,keras&perline=10" alt="AI and ML"/><br/>
-
-  <!-- DevOps, Cloud & Tools -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,js&perline=10" alt="Languages"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,redux,reactrouter,nodejs,express,flask,ejs&perline=10" alt="Frontend and Backend"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&perline=10" alt="Databases"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,keras&perline=10" alt="AI and ML"/><br/><br/>
   <img src="https://skillicons.dev/icons?i=docker,nginx,gcp,heroku,netlify,git,github,gitlab,githubactions&perline=10" alt="DevOps and Tools"/>
-</p>
+</div>
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=samirwatgule&theme=dark&hide_border=false&include_all_commits=true&count_private=false" />
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=samirwatgule&theme=dark&hide_border=false" />
-  <br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=samirwatgule&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=samirwatgule&theme=github-dark-blue&hide_border=true&background=0d1117">
+    <img src="https://streak-stats.demolab.com/?user=samirwatgule&theme=default&hide_border=true" alt="GitHub streak" width="49%">
+  </picture>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=samirwatgule&bg_color=0d1117&color=8b949e&line=36bcf7&point=a371f7&area=true&area_color=36bcf7&hide_border=true">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samirwatgule&bg_color=ffffff&color=59636e&line=0969da&point=8250df&area=true&area_color=0969da&hide_border=true" alt="Contribution graph" width="100%">
+</picture>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=samirwatgule&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+</p>
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=samirwatgule&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
