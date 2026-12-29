@@ -40,11 +40,24 @@ My paper, *Comprehensive Deepfake Detection: A Comparative Study on Image and Vi
 
 ## 🏆 Highlights
 
-| Event | Result |
-| --- | --- |
-| HackWack 2.0 · 2025 | First runner-up among 150+ teams |
-| HackAIthon 2025 | First runner-up among 100+ teams |
-| 9th National Social Enterprise Idea Challenge · Azim Premji University | Top 15 |
+<details open>
+  <summary>🥈 <strong>Two second-place finishes</strong> · Hackathons in 2025</summary>
+  <ul>
+    <li><strong>HackWack 2.0</strong> — 2nd out of 150+ teams</li>
+    <li><strong>HackAIthon</strong> — 2nd out of 100+ teams</li>
+  </ul>
+</details>
+
+<details>
+  <summary>🏅 <strong>National top 15</strong> · Social Enterprise Idea Challenge</summary>
+  <p>My entry placed in the top 15 at the 9th National Social Enterprise Idea Challenge, hosted by Azim Premji University in Bengaluru.</p>
+</details>
+
+<details>
+  <summary>📄 <strong>Paper accepted at IEEE PuneCon 2025</strong> · Deepfake detection</summary>
+  <p>My paper, <em>Comprehensive Deepfake Detection: A Comparative Study on Image and Video Forgery</em>, compares deep learning models for detecting manipulated images and videos.</p>
+  <p><a href="https://github.com/samirwatgule/deepfake-image-detection-system">Explore the image detection project ↗</a></p>
+</details>
 
 ## 📊 GitHub stats
 
