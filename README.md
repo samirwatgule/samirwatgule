@@ -1,7 +1,7 @@
 <a href="https://samir-watgule.vercel.app/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.png">
-    <img src="./assets/header.svg" width="100%" alt="Sameer Watgule · Full-stack developer in Nagpur, India">
+    <img src="./assets/header.svg" width="100%" alt="Samir Watgule · Full-stack developer in Nagpur, India">
   </picture>
 </a>
 
@@ -14,7 +14,7 @@
 
 ## 💫 About me
 
-👋 Hi, I’m **Sameer**. I build full-stack web applications with React, Node.js, Express, and PostgreSQL. I graduated from S.B. Jain Institute of Technology in Nagpur with a B.Tech in Computer Science and Engineering.
+👋 Hi, I’m **Samir**. I build full-stack web applications with React, Node.js, Express, and PostgreSQL. I graduated from S.B. Jain Institute of Technology in Nagpur with a B.Tech in Computer Science and Engineering.
 
 - 🌱 I’m learning how to deploy and scale apps with AWS, Linux, Docker, Kubernetes, and CI/CD pipelines.
 - 👯 I’d love to collaborate on open-source web apps, especially projects that need a React interface or a REST API.
