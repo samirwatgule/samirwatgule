@@ -1,4 +1,4 @@
-<a href="https://samir-watgule.vercel.app/"><img src="./assets/header.png" width="100%" alt="Samir Watgule · Full-stack developer in Nagpur, India"></a>
+<a href="https://samir-watgule.vercel.app/"><img src="./assets/header.png" width="100%" alt="Sameer Watgule · Full-stack developer in Nagpur, India"></a>
 
 <p align="center">
   <a href="https://samir-watgule.vercel.app/"><img src="./assets/portfolio.png" height="38" alt="Portfolio"></a>
@@ -7,47 +7,63 @@
   <a href="https://samir-watgule.vercel.app/Samir-Watgule-Resume.pdf"><img src="./assets/resume.png" height="38" alt="Résumé"></a>
 </p>
 
-# 💫 About Me:
-👋 Hi, I'm Sameer — a Full-Stack Developer passionate about building modern web applications and exploring cloud technologies.<br><br>🔭 I'm currently working on: Building full-stack web applications and exploring scalable software solutions.<br>👯 I'm looking to collaborate on: Open-source projects, full-stack development, and real-world software applications.<br>🤝 I'm looking for help with: System design, cloud architecture, DevOps practices, and application scalability.<br>🌱 I'm currently learning: Cloud Computing (AWS), DevOps, Docker, Kubernetes, Linux, CI/CD, and cloud infrastructure.<br>💬 Ask me about: React.js, JavaScript, Node.js, Express.js, PostgreSQL, Prisma, REST APIs, and Full-Stack Development.<br>⚡ Fun fact: I'm a 2× hackathon runner-up who enjoys solving problems, building projects, and learning new technologies.
+## 💫 About me
 
+👋 Hi, I’m **Sameer**. I build full-stack web applications with React, Node.js, Express, and PostgreSQL. I graduated from S.B. Jain Institute of Technology in Nagpur with a B.Tech in Computer Science and Engineering.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/samir-watgule-5849a528a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sameer2004watgule@gmail.com) 
+- 🌱 I’m learning how to deploy and scale apps with AWS, Linux, Docker, Kubernetes, and CI/CD pipelines.
+- 👯 I’d love to collaborate on open-source web apps, especially projects that need a React interface or a REST API.
+- 🤝 I’m looking for advice on system design, cloud architecture, and running applications in production.
+- 💬 Ask me about JavaScript, React, Node.js, Express, PostgreSQL, or Prisma.
 
-# 💻 Tech Stack:
+## 🚀 Featured work
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,html,js&perline=10" alt="Languages"/><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,redux,reactrouter,nodejs,express,flask,ejs&perline=10" alt="Frontend and Backend"/><br/><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&perline=10" alt="Databases"/><br/><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,keras&perline=10" alt="AI and ML"/><br/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,gcp,heroku,netlify,git,github,gitlab,githubactions&perline=10" alt="DevOps and Tools"/>
-</div>
+**💧 Machdeal · Full-stack development internship**  
+At Machdeal India, I built responsive pages, connected them to Express APIs, and worked on sign-in. I also integrated an AI chatbot to help customers choose a water purifier.
 
-# 📊 GitHub Stats:
+**🔎 [Deepfake image detection](https://github.com/samirwatgule/deepfake-image-detection-system) · AI and image processing internship**  
+At MRSAC, VNIT Nagpur, I combined predictions from InceptionV3 and Xception to detect manipulated images and built a Flask interface for testing them.
+
+My paper, *Comprehensive Deepfake Detection: A Comparative Study on Image and Video Forgery*, was accepted at **IEEE PuneCon 2025**.
+
+## 💻 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,python,java,c,cpp,html,css" alt="JavaScript, Python, Java, C, C++, HTML, CSS"><br><br>
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite,nodejs,express,flask,django" alt="React, Redux, Tailwind CSS, Vite, Node.js, Express, Flask, Django"><br><br>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,mysql,firebase" alt="PostgreSQL, Prisma, MongoDB, MySQL, Firebase"><br><br>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="TensorFlow, PyTorch"><br><br>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,gcp,heroku,netlify,git,github,gitlab,githubactions" alt="Docker, Nginx, Google Cloud, Heroku, Netlify, Git, GitHub, GitLab, GitHub Actions">
+</p>
+
+<p align="center">I also use React Router, EJS, Keras, and Django REST Framework.</p>
+
+## 🏆 Highlights
+
+| Event | Result |
+| --- | --- |
+| HackWack 2.0 · 2025 | First runner-up among 150+ teams |
+| HackAIthon 2025 | First runner-up among 100+ teams |
+| 9th National Social Enterprise Idea Challenge · Azim Premji University | Top 15 |
+
+## 📊 GitHub stats
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=samirwatgule&theme=github-dark-blue&hide_border=true&background=0d1117">
-    <img src="https://streak-stats.demolab.com/?user=samirwatgule&theme=default&hide_border=true" alt="GitHub streak" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=samirwatgule&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0d1117">
+    <img src="https://streak-stats.demolab.com/?user=samirwatgule&amp;theme=default&amp;hide_border=true" alt="GitHub contribution streak for samirwatgule" width="495">
   </picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=samirwatgule&bg_color=0d1117&color=8b949e&line=36bcf7&point=a371f7&area=true&area_color=36bcf7&hide_border=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samirwatgule&bg_color=ffffff&color=59636e&line=0969da&point=8250df&area=true&area_color=0969da&hide_border=true" alt="Contribution graph" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=samirwatgule&amp;bg_color=0d1117&amp;color=8b949e&amp;line=36bcf7&amp;point=a371f7&amp;area=true&amp;area_color=36bcf7&amp;hide_border=true&amp;hide_title=true">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samirwatgule&amp;bg_color=ffffff&amp;color=59636e&amp;line=0969da&amp;point=8250df&amp;area=true&amp;area_color=0969da&amp;hide_border=true&amp;hide_title=true" alt="GitHub contributions over the last month" width="100%">
 </picture>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=samirwatgule&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+  <a href="https://github.com/samirwatgule?tab=repositories">Browse my repositories ↗</a>
 </p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=samirwatgule&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=samirwatgule&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=samirwatgule&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=samirwatgule&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views">
+</p>
