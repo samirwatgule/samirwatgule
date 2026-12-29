@@ -40,6 +40,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=samirwatgule&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=samirwatgule&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
