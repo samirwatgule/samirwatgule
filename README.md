@@ -1,4 +1,9 @@
-<a href="https://samir-watgule.vercel.app/"><img src="./assets/header.png" width="100%" alt="Sameer Watgule · Full-stack developer in Nagpur, India"></a>
+<a href="https://samir-watgule.vercel.app/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header.png">
+    <img src="./assets/header.svg" width="100%" alt="Sameer Watgule · Full-stack developer in Nagpur, India">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://samir-watgule.vercel.app/"><img src="./assets/portfolio.png" height="38" alt="Portfolio"></a>
@@ -23,8 +28,6 @@ At Machdeal India, I built responsive pages, connected them to Express APIs, and
 
 **🔎 [Deepfake image detection](https://github.com/samirwatgule/deepfake-image-detection-system) · AI and image processing internship**  
 At MRSAC, VNIT Nagpur, I combined predictions from InceptionV3 and Xception to detect manipulated images and built a Flask interface for testing them.
-
-My paper, *Comprehensive Deepfake Detection: A Comparative Study on Image and Video Forgery*, was accepted at **IEEE PuneCon 2025**.
 
 ## 💻 Tech stack
 
